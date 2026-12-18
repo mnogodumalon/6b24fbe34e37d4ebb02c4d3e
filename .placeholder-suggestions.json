@@ -1,0 +1,8 @@
+{
+  "TesteintraegeDialog.tsx": {
+    "titel": "z. B. Login-Test",
+    "beschreibung": "Was wird getestet?",
+    "testdatum": "Wann findet der Test statt?",
+    "anzahl": "z. B. 5"
+  }
+}

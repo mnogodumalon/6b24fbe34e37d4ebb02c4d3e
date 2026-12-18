@@ -1,0 +1,29 @@
+{
+  "pages": {
+    "en": {
+      "Abschließen": "Complete",
+      "Alle Tests sind erledigt — {0}.": "All tests are done — {0}.",
+      "Als Nächstes steht {0} am {1} an.": "Next up is {0} on {1}.",
+      "Ansehen": "View",
+      "Anstehende Testdaten": "Upcoming test dates",
+      "Erfolgsquote": "Success rate",
+      "Hohe Priorität offen": "High priority open",
+      "Keine Tests in dieser Auswahl.": "No tests in this selection.",
+      "Keine Tests mit anstehendem Datum.": "No tests with an upcoming date.",
+      "Lege deinen ersten Testeintrag an.": "Create your first test entry.",
+      "Neuer Test": "New test",
+      "Nichts Dringendes": "Nothing urgent",
+      "Noch keine Tests erfasst.": "No tests recorded yet.",
+      "Offene Tests nach Priorität": "Open tests by priority",
+      "Ohne Status": "No status",
+      "Test abschließen": "Complete test",
+      "Tests nach Status": "Tests by status",
+      "Zuerst erledigen": "Do first",
+      "{0} hat hohe Priorität und ist noch offen.": "{0} has high priority and is still open.",
+      "{0} ist überfällig.": "{0} is overdue.",
+      "{0} von {1} abgeschlossenen Tests erfolgreich": "{0} of {1} completed tests successful",
+      "überfällig — Testdatum war {0}.": "overdue — test date was {0}."
+    }
+  },
+  "v": 1
+}
